@@ -1,7 +1,6 @@
 import "../styles/globals.css";
 import "../styles/toast.css";
 import "../styles/dashboard.css";
-import { Rajdhani } from "next/font/google";
 import { Provider } from "react-redux";
 import store from "../store";
 import { SessionProvider } from "next-auth/react"
@@ -12,13 +11,19 @@ import "react-toastify/dist/ReactToastify.css";
 import Head from "next/head";
 
 let persistor = persistStore(store);
-// Khởi tạo font Rajdhani từ Google Fonts
+
+// Font Rajdhani được load qua CSS trong globals.css để tránh lỗi build trên VPS
+// Nếu cần sử dụng next/font, có thể uncomment code bên dưới và cấu hình network cho VPS
+/*
+import { Rajdhani } from "next/font/google";
 const rajdhani = Rajdhani({
   subsets: ["latin"],
   weight: ["300", "400", "500", "600", "700"],
   display: "swap",
   variable: "--ltn__heading-font",
+  fallback: ["Arial", "Helvetica", "sans-serif"],
 });
+*/
   function MyApp({ Component, pageProps: { session, meta, ...pageProps } }) {
   
   return (
