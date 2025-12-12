@@ -1,0 +1,47 @@
+[
+    {
+        "id": 1,
+        "name": "Lê Bích Thủy",
+        "role": "MC/BTV chuyên nghiệp",
+        "imageUrl": "/images/bt.jpg",
+        "description": "MC/BTV với 8 năm kinh nghiệm trong lĩnh vực báo chí, truyền hình. Hiện đang làm việc tại Đài Truyền hình Kỹ thuật số VTC và Báo Xây dựng.",
+        "experience": "8+ năm kinh nghiệm",
+        "specialties": ["MC/BTV Truyền hình", "MC sự kiện", "Đào tạo MC", "Quản trị Báo chí Truyền thông"],
+        "achievements": [
+          "• MC/BTV Đài Truyền hình Kỹ thuật số VTC",
+          "• MC/BTV Báo Xây dựng",
+          "• Thạc sĩ Quản trị Báo chí Truyền thông",
+          "• 8 năm kinh nghiệm trong lĩnh vực báo chí, truyền hình",
+          "• 8 năm kinh nghiệm dẫn sự kiện",
+          "• 7 năm kinh nghiệm đào tạo trong lĩnh vực MC"
+        ],
+        "socialLinks": {
+          "facebook": "https://www.facebook.com/jerry.dcy",
+          "instagram": "https://www.instagram.com/jerry.dcy",
+          "linkedin": "#"
+        }
+      },
+
+
+  {
+    "id": 3,
+    "name": "MC Hồng Quyên",
+    "role": "MC/BTV chuyên nghiệp",
+    "imageUrl": "/images/mc-hong-quyen-1.webp",
+    "description": "MC/BTV với 8 năm kinh nghiệm trong lĩnh vực báo chí, truyền hình. Hiện đang làm việc tại Truyền hình Quốc hội Việt Nam và Đài truyền hình Kỹ thuật số VTC.",
+    "experience": "8+ năm kinh nghiệm",
+    "specialties": ["MC/BTV Truyền hình", "MC sự kiện", "Đào tạo MC trẻ em", "Đào tạo MC người lớn"],
+    "achievements": [
+      "• MC/BTV Truyền hình Quốc hội Việt Nam",
+      "• MC/BTV Đài truyền hình Kỹ thuật số VTC", 
+      "• 6 năm kinh nghiệm làm MC sự kiện tại Bắc Giang và Hà Nội",
+      "• Chuyên gia đào tạo MC trẻ em và người lớn"
+    ],
+    "socialLinks": {
+      "facebook": "https://www.facebook.com/hong.quyen.645039",
+      "instagram": "https://www.instagram.com/hongquyen_1999",
+      "linkedin": "#"
+    }
+  }
+  
+]
